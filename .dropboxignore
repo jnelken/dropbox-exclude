@@ -1,0 +1,49 @@
+# .dropboxignore - Patterns for directories to exclude from Dropbox sync
+# This file works like .gitignore but for Dropbox exclusions
+# Each pattern will be processed by the weekly automation script
+
+# Node.js dependencies
+node_modules
+
+# Build directories
+dist
+build
+.next
+.nuxt
+
+# Development directories
+.vscode/settings.json
+.idea
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Cache directories
+.cache
+.npm
+.yarn
+.pnpm-store
+
+# Temporary directories
+tmp
+temp
+.tmp
+
+# Log directories
+logs
+*.log
+
+# Python cache
+__pycache__
+*.pyc
+.pytest_cache
+
+# Ruby cache
+.bundle
+
+# Go cache
+vendor
+
+# Rust cache
+target
